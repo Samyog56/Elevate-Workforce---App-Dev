@@ -1,0 +1,6 @@
+{
+  "name": "Elevate Workforce",
+  "description": "Premier professional platform connecting Nepal's exceptional tech and business talent with global and local opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

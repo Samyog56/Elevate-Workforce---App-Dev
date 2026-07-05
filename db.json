@@ -1,0 +1,62 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "full_name": "Alexander",
+      "email": "seeker@elevate.np",
+      "password": "password123",
+      "role": "user",
+      "phone": "9841223344",
+      "profile_image": "https://api.dicebear.com/7.x/initials/svg?seed=Alexander",
+      "resume": "cv-alexander.pdf",
+      "education": "Kathmandu University (KU)",
+      "experience": "Mid Level",
+      "skills": "React, TypeScript, Node.js, Tailwind CSS",
+      "bio": "Experienced full-stack development professional ready to join agile workspaces in Nepal."
+    },
+    {
+      "id": 2,
+      "full_name": "Satish Karki",
+      "email": "satish@gmail.com",
+      "password": "@Satish123",
+      "role": "user",
+      "phone": "0987651234",
+      "education": "BSc CSIT",
+      "experience": "Entry Level",
+      "skills": "React, Java, dotnet",
+      "bio": "Professional Software Developer",
+      "profile_image": "https://api.dicebear.com/7.x/initials/svg?seed=Satish%20Karki",
+      "created_at": "2026-06-03T12:22:34.082Z"
+    }
+  ],
+  "companies": [
+    {
+      "id": 1,
+      "company_name": "Code Art Web Tech",
+      "email": "employer@elevate.np",
+      "password": "password123",
+      "website": "https://codeart.com.np",
+      "location": "Kamaladi, Kathmandu",
+      "description": "Premier web app craft shop and staffing agency partner.",
+      "logo": "https://lh3.googleusercontent.com/aida-public/AB6AXuBnNiLwkoDRcrsrVHSrLHUd9RvNfs07odAtkiEroW5O7tVfrDhOwv8nByki9GZFjiMFnfI3LbwQOaasq6NzXKXL9OkXPMS6-sE_NNaeh-8JmpP0c-4TRhWJ6qoVwqhmM2fl1jpuAryycKLeKJ2fnYifFmvqa2AneT1UN01YzO3-wPPotv5igdGaBo5Mt_YmIwLEw0jPviR5uHXuLl9wOztIgDmkV5QjAVNNtPcdljGi_aiTohq5AThPErjpBoyFg8O9kMa5U8kn4hCF"
+    }
+  ],
+  "jobs": [
+    {
+      "id": 1,
+      "company_id": 1,
+      "title": "Senior Frontend Developer",
+      "category": "Software Engineering",
+      "salary": "NPR 120,000 - 150,000 / month",
+      "location": "Kathmandu, Nepal (Onsite)",
+      "job_type": "Full-time",
+      "experience_level": "Senior Level",
+      "description": "We are seeking an expert Frontend Engineer to build robust products using React, TypeScript & Tailwind.",
+      "status": "Active",
+      "candidates_count": 0,
+      "created_at": "2026-06-03T12:05:50.264Z"
+    }
+  ],
+  "applications": [],
+  "saved_jobs": []
+}
